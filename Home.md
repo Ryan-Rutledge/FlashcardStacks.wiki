@@ -1,1 +1,1 @@
-[FlashcardStacks Documentation](../Flashcardstacks-Documentation)
+[FlashcardStacks Documentation](Flashcardstacks-Documentation)
