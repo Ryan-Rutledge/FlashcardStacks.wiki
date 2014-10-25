@@ -1,7 +1,7 @@
 # FlashcardStacks Documentation
 
 ### Basic FlashcardStacks
-* Creating a Basic Stack of Flashcards
+* [Creating a Basic Stack of Flashcards](Basics)
 * Data Attribute Modifiers
 
 ### Advanced FlashcardStacks
