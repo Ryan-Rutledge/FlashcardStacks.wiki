@@ -32,7 +32,7 @@ There are three steps to adding a stack of flashcards to a webpage:
 </div>
 ```
 
-##### 3. Finally, run `fc.init().enableAll()` when the page is loaded
+##### 3. Finally, run `fc.init()` when the page is loaded
 ```html
-<body onload="fc.init().enableAll()">
+<body onload="fc.init()">
 ```
