@@ -1,19 +1,25 @@
 # [FlashcardStacks Documentation](Home)
 
-### Creating a Basic Stack of Flashcards
+## Creating a Basic Stack of Flashcards
 
-There are three steps to adding a stack of flashcards to a webpage:
-
-##### 1. Link to "flashcard.js" and "flashcard.css" in head tag
+### 1. Link to "flashcard.js" and "flashcard.css" in head tag
 ```html
 <link href="css/flashcardStacks.css" rel="stylesheet" type="text/css" />
 <script src="js/flashcardStacks.js" type="text/javascript"></script>
 ```
 
-##### 2. Add a div of class "fc_container" with child divs of class "fc_content"
+### 2. Create a div of class "fc_container"
 ```html
 <!-- Make sure that all "fc_container" elements have a unique id -->
 <div id="unique_id" class="fc_container">
+</div>
+```
+
+## 3. Insert divs of class "fc_content" into "fc_container"
+
+```html
+<div id="unique_id" class="fc_container">
+  <!-- Card one -->
   <div class="fc_content">
     <!-- Front of card one -->
   </div>
@@ -21,6 +27,7 @@ There are three steps to adding a stack of flashcards to a webpage:
     <!-- Back of card one -->
   </div>
 
+  <!-- Card two -->
   <div class="fc_content">
     <!-- Front of card two -->
   </div>
@@ -31,8 +38,7 @@ There are three steps to adding a stack of flashcards to a webpage:
  <!-- etc. -->
 </div>
 ```
-
-##### 3. Finally, run `fc.init()` when the page is loaded
+### 4. Run `fc.init()` when the page is loaded
 ```html
 <body onload="fc.init()">
 ```
