@@ -1,10 +1,10 @@
 # [FlashcardStacks Documentation](Home)
 
-## Dimension Modifiers
+## Dimensions
 
 Flashcard dimensions of a stack can be set with the `data-fc-width` and `data-fc-height` attributes.
 
-#### Implementation
+### Implementation
 
 ```html
 <div id="unique_id" class="fc_container" data-fc-width="500" data-fc-height="400">
@@ -12,16 +12,22 @@ Flashcard dimensions of a stack can be set with the `data-fc-width` and `data-fc
 </div>
 ```
 
-#### Defaults
-
-* `data-fc-width="600"`
-* `data-fc-height="400"`
-
-#### Effects
+### Effects
 
 * Sets flashcard max width and height
 * Sets flashcard aspect ratio
 
-#### Notes
+### Defaults
+
+* `data-fc-width="600"`
+* `data-fc-height="400"`
+
+
+## Margins
+
+To be continued...
+
+
+## Notes
 
 * Flashcards will re-size to maximum possible dimensions
