@@ -1,6 +1,6 @@
 # [FlashcardStacks Documentation](Home)
 
-[Arrow Keys](#arrow-keys) | [Clicking](#effects) | [Dragging](#dragging) | [Swiping](#swiping) | [Tilting](#tilting) | [Notes](#notes)
+[Arrow Keys](#arrow-keys) | [Clicking](#clicking) | [Dragging](#dragging) | [Swiping](#swiping) | [Tilting](#tilting) | [Notes](#notes)
 
 ***
 
