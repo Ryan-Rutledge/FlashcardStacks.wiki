@@ -98,10 +98,11 @@ Indicative tilting is enabled by adding the `fc-tilt` attribute to the `fc_conta
 
 ### Effects
 
-* Card will tilt left or right, or move slightly up or down while being swiped/dragged to indicate that it will flip or move at the end of the swipe/drag event.
+* Card will tilt left or right, or move slightly up or down while being swiped/dragged to indicate that it will flip or move at the end of the event.
 
 
 <br />
 ## Notes
 
 * If no enable attributes are used, all features will be enabled.
+* Arrow keys are unaffected by the `fc-enableTilt` attribute.
