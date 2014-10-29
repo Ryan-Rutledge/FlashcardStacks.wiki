@@ -22,6 +22,7 @@ Flashcard dimensions of a stack can be set with the `fc-width` and `fc-height` a
 * `fc-width="600"`
 * `fc-height="400"`
 
+
 <br />
 ## Margins
 
@@ -46,6 +47,7 @@ The margins can be set with `fc-margin` attribute.
 ### Defaults
 
 * `fc-margin="1%"`
+
 
 <br />
 ## Notes
