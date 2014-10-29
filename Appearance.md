@@ -41,7 +41,7 @@ The margins can be set with `fc-margin` attribute.
 ### Effects
 
 * Sets the flashcard's minimum distance from the edge of the container.
-* Is actually setting the "fc_outerHolder" class element's CSS padding. 
+* Is actually setting the `fc_outerHolder` class element's CSS padding. 
 
 ### Defaults
 
