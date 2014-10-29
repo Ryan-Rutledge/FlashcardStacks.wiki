@@ -1,4 +1,8 @@
-# [FlashcardStacks Documentation](Home)
+# Appearance
+
+[Dimensions](#dimensions) | [Margins](#margins)
+
+***
 
 ## Dimensions
 
