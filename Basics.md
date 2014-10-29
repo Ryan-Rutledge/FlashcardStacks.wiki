@@ -4,8 +4,8 @@
 
 #### 1. Link to "flashcard.js" and "flashcard.css" in head tag
 ```html
-<link href="css/flashcardStacks.css" rel="stylesheet" type="text/css" />
-<script src="js/flashcardStacks.js" type="text/javascript"></script>
+<link href="flashcardStacks.css" rel="stylesheet" type="text/css" />
+<script src="flashcardStacks.js" type="text/javascript"></script>
 ```
 
 #### 2. Create a div of class "fc_container"
