@@ -12,7 +12,7 @@
     * [Margins](Appearance#margins)
 * [Enabling Features](Enablers)
     * [Arrow Keys](Enablers#arrow-keys)
-    * [Clicking](Enablers#effects)
+    * [Clicking](Enablers#clicking)
     * [Dragging](Enablers#dragging)
     * [Swiping](Enablers#swiping)
     * [Tilting](Enablers#tilting)
