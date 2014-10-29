@@ -8,17 +8,17 @@
 <script src="flashcardStacks.js" type="text/javascript"></script>
 ```
 
-#### 2. Create a div of class "fc_container"
+#### 2. Create a div of class `fc_container`
 
-The "fc_container" element _must_ have a unique id.
+The `fc_container` element _must_ have a unique id.
 ```html
 <div id="unique_id" class="fc_container">
 </div>
 ```
 
-#### 3. Insert divs of class "fc_content" into "fc_container"
+#### 3. Insert divs of class `fc_content` into `fc_container`
 
-There _must_ be an even number of "fc_content" elements. These elements will become the sides of the flashcards.
+There _must_ be an even number of `fc_content` elements. These elements will become the sides of the flashcards.
 ```html
 <div id="unique_id" class="fc_container">
 
