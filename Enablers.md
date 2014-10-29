@@ -1,4 +1,4 @@
-# [FlashcardStacks Documentation](Home)
+# Enabling Features
 
 [Arrow Keys](#arrow-keys) | [Clicking](#clicking) | [Dragging](#dragging) | [Swiping](#swiping) | [Tilting](#tilting) | [Notes](#notes)
 
