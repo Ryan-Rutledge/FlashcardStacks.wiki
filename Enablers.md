@@ -100,5 +100,4 @@ Indicative tilting is enabled by adding the `fc-tilt` attribute to the `fc_conta
 <br />
 ## Notes
 
-* If no enable attributes are used, all enablers are turned on.
-* If any enable attribute is used, only the enablers specified are turned on.
+* If no enable attributes are used, all features will be enabled.
