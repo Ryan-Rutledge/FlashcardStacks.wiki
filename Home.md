@@ -10,12 +10,12 @@
 * [Appearance](Appearance)
     * [Dimensions](Appearance#dimensions)
     * [Margins](Appearance#margins)
-* Enabling Features
-    * Arrow Keys
-    * Clicking
-    * Dragging
-    * Swiping
-    * Tilting
+* [Enabling Features](Enablers)
+    * [Arrow Keys](Enablers#arrow-keys)
+    * [Clicking](Enablers#effects)
+    * [Dragging](Enablers#dragging)
+    * [Swiping](Enablers#swiping)
+    * [Tilting](Enablers#tilting)
 * Event Handlers
 
 
