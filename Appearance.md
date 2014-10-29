@@ -30,7 +30,7 @@ The margins can be set with `fc-margin` attribute.
 ### Implementation
 
 ```html
-div id="unique_id" class="fc_container" fc-margin="10% 5px">
+<div id="unique_id" class="fc_container" fc-margin="10% 5px">
   <!--
     The top and bottom margins of the cards in this stack are 10%,
     and the left and right margins are 5px.
