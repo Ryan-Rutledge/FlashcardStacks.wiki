@@ -47,3 +47,13 @@ There _must_ be an even number of `fc_content` elements. These elements will bec
   <!-- etc. -->
 </body>
 ```
+
+#### 5. In CSS, set the dimensions of the `fc_container` class
+
+The container can be placed anywhere, and be any size. The flashcards will automatically appear inside the container, and re-size to fit within it if the dimensions change.
+```css
+.fc_container {
+  height: 400px;
+  width: 600px;
+}
+```
