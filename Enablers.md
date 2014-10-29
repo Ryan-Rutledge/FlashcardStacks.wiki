@@ -1,5 +1,9 @@
 # [FlashcardStacks Documentation](Home)
 
+[Arrow Keys](#arrow-keys) | [Clicking](#effects) | [Dragging](#dragging) | [Swiping](#swiping) | [Tilting](#tilting) | [Notes](#notes)
+
+***
+
 ## Arrow Keys
 
 Arrow keys are enabled by adding the `fc-enableArrowkeys` attribute to a `fc_container` class.
