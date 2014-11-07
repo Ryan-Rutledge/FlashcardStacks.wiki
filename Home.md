@@ -1,24 +1,29 @@
 # FlashcardStacks Documentation
 
-## Basic FlashcardStacks
-
-### Getting Started
+## Getting Started
 * [Creating a Basic Stack of Flashcards](Basics)
 
-### Attribute Modifiers
+## Setup
 
-* [Appearance](Appearance)
-    * [Dimensions](Appearance#dimensions)
-    * [Margins](Appearance#margins)
-* [Enabling Features](Enablers)
-    * [Arrow Keys](Enablers#arrow-keys)
-    * [Clicking](Enablers#clicking)
-    * [Dragging](Enablers#dragging)
-    * [Swiping](Enablers#swiping)
-    * [Tilting](Enablers#tilting)
-* Event Handlers
+### [Appearance](Appearance)
+* [Dimensions](Appearance#dimensions)
+* [Margins](Appearance#margins)
 
+### [Enabling Features](Enablers)
+* [Arrow Keys](Enablers#arrow-keys)
+* [Clicking](Enablers#clicking)
+* [Dragging](Enablers#dragging)
+* [Swiping](Enablers#swiping)
+* [Tilting](Enablers#tilting)
 
-## Advanced FlashcardStacks
-* Canvas flashcards
-* Event Handlers
+## Events
+
+### Switching cards
+* onSwitch
+* onSwitchFinish
+* onEnter
+* onLeave
+
+### Flip Events
+
+## Canvas Flashcards
