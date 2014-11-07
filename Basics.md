@@ -1,8 +1,7 @@
 # Creating a Basic Stack of Flashcards
 
-#### 1. Link to "flashcard.js" and "flashcard.css" in the head tag
+#### 1. Link to "flashcard.js" in the head tag
 ```html
-<link href="flashcardStacks.css" rel="stylesheet" type="text/css" />
 <script src="flashcardStacks.js" type="text/javascript"></script>
 ```
 
