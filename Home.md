@@ -19,11 +19,19 @@
 ## Events
 
 ### Switching cards
-* onSwitch
-* onSwitchFinish
+
 * onEnter
 * onLeave
+* onSwitch
+* onSwitchFinish
 
 ### Flip Events
+
+* onFlip
+* onFlipDown
+* onFlipFinish
+* onFlipLeft
+* onFlipRight
+* onFlipUp
 
 ## Canvas Flashcards
