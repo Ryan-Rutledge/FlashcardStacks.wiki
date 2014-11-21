@@ -34,5 +34,3 @@
 * onFlipLeft
 * onFlipRight
 * onFlipUp
-
-## Canvas Flashcards
