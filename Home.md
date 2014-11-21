@@ -26,7 +26,7 @@
 * onSwitch
 * onSwitchFinish
 
-### Flip Events
+### Flipping cards
 
 * onFlip
 * onFlipDown
