@@ -1,7 +1,8 @@
 # FlashcardStacks Documentation
 
 ## Getting Started
-* [Creating a Basic Stack of Flashcards](Basics)
+* [Creating a Basic Stack of Flashcards](HTML-Flashcards)
+* [Creating a Stack of Canvas Flashcards](Canvas-Flashcards)
 
 ## Setup
 
