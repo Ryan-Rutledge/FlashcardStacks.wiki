@@ -7,8 +7,9 @@
 
 #### 2. Create a div of class `fc_container`
 
-The `fc_container` element _must_ have a unique id.
+The container can be placed anywhere, and be any size. The flashcards will automatically appear inside the container, and re-size to fit within it if the dimensions change.
 ```html
+<!-- The `fc_container` element must have a unique id. -->
 <div id="unique_id" class="fc_container">
 </div>
 ```
@@ -38,19 +39,10 @@ There _must_ be an even number of `fc_content` elements. These elements will bec
   <!-- etc. -->
 </div>
 ```
+
 #### 4. Run `fc.init()` on page load
 ```html
 <body onload="fc.init()">
   <!-- etc. -->
 </body>
-```
-
-#### 5. In CSS, set the dimensions of the `fc_container` class
-
-The container can be placed anywhere, and be any size. The flashcards will automatically appear inside the container, and re-size to fit within it if the dimensions change.
-```css
-.fc_container {
-  height: 400px;
-  width: 600px;
-}
 ```
