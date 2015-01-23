@@ -28,18 +28,6 @@ CustomCardClass.prototype.onSwitchFinish() {
 }
 ```
 
-## Enter
-
-The `onEnter` event is called at the moment a new card begins to enter the stack.
-
-### Implementation
-
-```javascript
-CustomCardClass.prototype.onEnter() {
-  // Code to execute while card is entering stack
-}
-```
-
 ## Leave
 
 The `onLeave` event is called at the moment a card leaves the stack, but before a new card has entered.
@@ -49,5 +37,17 @@ The `onLeave` event is called at the moment a card leaves the stack, but before 
 ```javascript
 CustomCardClass.prototype.onEnter() {
   // Code to execute while card is leaving stack
+}
+```
+
+## Enter
+
+The `onEnter` event is called at the moment a new card begins to enter the stack.
+
+### Implementation
+
+```javascript
+CustomCardClass.prototype.onEnter() {
+  // Code to execute while card is entering stack
 }
 ```
