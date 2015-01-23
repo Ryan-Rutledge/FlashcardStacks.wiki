@@ -21,10 +21,10 @@
 
 ### Switching cards
 
-* onEnter
-* onLeave
-* onSwitch
-* onSwitchFinish
+* [Switching](Switching#switching)
+* [Finishing](Switching#finishing)
+* [Entering](Switching#entering)
+* [Leaving](Switching#leaving)
 
 ### Flipping cards
 
