@@ -19,7 +19,7 @@
 
 ## Events
 
-### Switching cards
+### [Switching cards](Switching)
 
 * [Switching](Switching#switching)
 * [Finishing](Switching#finishing)
