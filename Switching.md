@@ -86,4 +86,11 @@ OR
 
 ## Notes
 
-* Card switch events can be applied to individual cards through HTML, but can only be changed or removed through JavaScript.
+* Only HTML attributes can assign card switch events to entire stacks.
+* Both HTML attributes and JavaScript can assign card switch events to individual cards, but only JavaScript can change or remove them.
+* In cases where both a stack and an individual card within in it have their own switch events, the flip event of the card is handled immediately before the stack's.
+* Card switch events are handled in the following order:
+ * onSwitch
+ * onSwitchLeave
+ * onSwitchEnter
+ * onSwitchFinish
