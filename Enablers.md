@@ -26,12 +26,12 @@ Arrow keys are enabled by adding the `fc-enableArrowkeys` attribute to a `fc_con
 <br />
 ## Clicking
 
-Clicking is enabled by adding the `fc-click` attribute to the `fc_container` class.
+Clicking is enabled by adding the `fc-enableClick` attribute to the `fc_container` class.
 
 ### Implementation
 
 ```html
-  <div id="unique_id" class="fc_container" fc-enableArrowkeys>
+  <div id="unique_id" class="fc_container" fc-enableClick>
     <!-- The cards in this stack will react to mouse clicks -->
   </div>
 ```
@@ -44,12 +44,12 @@ Clicking is enabled by adding the `fc-click` attribute to the `fc_container` cla
 <br />
 ## Dragging
 
-Mouse dragging is enabled by adding the `fc-drag` attribute to the `fc_container` class.
+Mouse dragging is enabled by adding the `fc-enableDrag` attribute to the `fc_container` class.
 
 ### Implementation
 
 ```html
-  <div id="unique_id" class="fc_container" fc-drag>
+  <div id="unique_id" class="fc_container" fc-enableDrag>
     <!-- The cards in this stack will react to mouse dragging -->
   </div>
 ```
@@ -65,12 +65,12 @@ Mouse dragging is enabled by adding the `fc-drag` attribute to the `fc_container
 <br />
 ## Swiping
 
-Touch swiping is enabled by adding the `fc-swipe` attribute to the `fc_container` class.
+Touch swiping is enabled by adding the `fc-enableSwipe` attribute to the `fc_container` class.
 
 ### Implementation
 
 ```html
-  <div id="unique_id" class="fc_container" fc-swipe>
+  <div id="unique_id" class="fc_container" fc-enableSwipe>
     <!-- The cards in this stack will react to touchscreen swiping -->
   </div>
 ```
@@ -86,12 +86,12 @@ Touch swiping is enabled by adding the `fc-swipe` attribute to the `fc_container
 <br />
 ## Tilting
 
-Indicative tilting is enabled by adding the `fc-tilt` attribute to the `fc_container` class.
+Indicative tilting is enabled by adding the `fc-enableTilt` attribute to the `fc_container` class.
 
 ### Implementation
 
 ```html
-  <div id="unique_id" class="fc_container" fc-tilt>
+  <div id="unique_id" class="fc_container" fc-enableTilt>
     <!-- The cards in this stack will tilt while being swiped or dragged -->
   </div>
 ```
@@ -105,4 +105,4 @@ Indicative tilting is enabled by adding the `fc-tilt` attribute to the `fc_conta
 ## Notes
 
 * If no enable attributes are used, all features will be enabled.
-* Arrow keys are unaffected by the `fc-enableTilt` attribute.
+* Arrow key animations are unaffected by the `fc-enableTilt` attribute.
