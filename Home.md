@@ -1,5 +1,10 @@
 # FlashcardStacks Documentation
 
+
+[Getting Started](#getting-started) | [Setup](#setup) | [Events](#events) | [Stack Manipulation](#stack-manipulation)
+
+***
+
 ## Getting Started
 * [Creating a Basic Stack of Flashcards](HTML-Flashcards)
 * [Creating a Stack of Canvas Flashcards](Canvas-Flashcards)
@@ -19,13 +24,6 @@
 
 ## Events
 
-### [Switching cards](Switching)
-
-* [Switching](Switching#switching)
-* [Finishing](Switching#finishing)
-* [Entering](Switching#entering)
-* [Leaving](Switching#leaving)
-
 ### Flipping cards
 
 * onFlip
@@ -34,3 +32,26 @@
 * onFlipLeft
 * onFlipRight
 * onFlipUp
+
+### [Switching cards](Switching)
+
+* [Switching](Switching#switching)
+* [Finishing](Switching#finishing)
+* [Entering](Switching#entering)
+* [Leaving](Switching#leaving)
+
+## Stack Manipulation
+
+### Accessing Stacks by ID
+
+### Altering Stacks
+
+* Pop
+* Push
+
+### Moving Cards
+
+* Flip Left
+* Flip Right
+* Switch Down
+* Switch Up
