@@ -1,6 +1,5 @@
 # FlashcardStacks Documentation
 
-
 [Getting Started](#getting-started) | [Setup](#setup) | [Events](#events) | [Stack Manipulation](#stack-manipulation)
 
 ***
