@@ -44,6 +44,9 @@
 
 ### [Accessing Stacks by ID](Access)
 
+* [Stacks Array](Access#stacks-array)
+* [Enabled Arrays](Access#enabled-arrays)
+
 ### Altering Stacks
 
 * Pop
