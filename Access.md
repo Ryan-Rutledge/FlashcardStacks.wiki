@@ -4,7 +4,7 @@
 
 ***
 
-## Stacks array
+## Stacks Array
 
 The `fc` class contains an associative array of Stack objects named `stacks`. Stack objects can be used to manipulate the corresponding stack of flashcards.
 
