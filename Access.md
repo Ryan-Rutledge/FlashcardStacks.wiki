@@ -1,5 +1,7 @@
 # Accessing Stacks By ID
 
+[Stacks Array](#stacks-array) | [Enabled Arrays](#enabled-arrays) |
+
 ***
 
 ## Stacks array
