@@ -8,7 +8,7 @@
 
 The `fc` class contains an associative array of Stack objects named `stacks`. The key for each stack is its unique id.
 
-Example:
+#### Example
 
 ```javascript
 // Store stack with HTML id 'unique_id' in variable 'curStack'
@@ -20,7 +20,7 @@ curStack.moveCard(fc.MOVEMENT.LEFT);
 
 ## Enabled Arrays
 
-The `fc` class also contains arrays of Stack objects for each enabled feature:
+The `fc` class also contains arrays pointing to Stack objects according to their active enablers:
 
 * `tiltStacks` - List of tilt enabled stacks
 * `dragStacks` - List of drag enabled stacks
@@ -28,7 +28,7 @@ The `fc` class also contains arrays of Stack objects for each enabled feature:
 * `swipeStacks` - List of swipe enabled stacks
 * `arrowkeyStacks` - List of arrowkey enabled stacks
 
-Example:
+#### Example
 
 ```javascript
 
