@@ -4,19 +4,27 @@
 
 ***
 
-## Arrow Keys
+## Enablers
 
-Arrow keys are enabled by adding the `fc-enableArrowkeys` attribute to a `fc_container` class.
+Enablers are pre-existing event handlers that can be easily applied to cards through HTML attributes.
 
-### Implementation
+### Usage
+
+Enablers are activated by adding the `fc-enable[enabler]` attribute to the `fc_container` class.
+
+#### Example
+
+This code will activate the Arrow Keys enabler:
 
 ```html
   <div id="unique_id" class="fc_container" fc-enableArrowkeys>
     <!-- The cards in this stack will react to arrow keys -->
   </div>
 ```
+## Arrow Keys
+### `fc-enableArrowKeys`
 
-### Effects
+The arrow keys enabler will cause the stack to react to arrow key click events.
 
 * Up key press - moves down the stack.
 * Down key press - moves up the stack.
@@ -26,34 +34,16 @@ Arrow keys are enabled by adding the `fc-enableArrowkeys` attribute to a `fc_con
 
 ## Clicking
 
-Clicking is enabled by adding the `fc-enableClick` attribute to the `fc_container` class.
+### `fc-enableClick`
 
-### Implementation
-
-```html
-  <div id="unique_id" class="fc_container" fc-enableClick>
-    <!-- The cards in this stack will react to mouse clicks -->
-  </div>
-```
-
-### Effects
-
-* Cards in stack will flip over when clicked
+The clicking enabler will cause cards in stack to flip over in reaction to click events.
 
 
 ## Dragging
 
-Mouse dragging is enabled by adding the `fc-enableDrag` attribute to the `fc_container` class.
+### `fc-enableDrag`
 
-### Implementation
-
-```html
-  <div id="unique_id" class="fc_container" fc-enableDrag>
-    <!-- The cards in this stack will react to mouse dragging -->
-  </div>
-```
-
-### Effects
+The dragging enabler will cause the stack to react to mouse drag events.
 
 * Dragging upwards moves down the stack.
 * Dragging downwards moves up the stack.
@@ -63,17 +53,9 @@ Mouse dragging is enabled by adding the `fc-enableDrag` attribute to the `fc_con
 
 ## Swiping
 
-Touch swiping is enabled by adding the `fc-enableSwipe` attribute to the `fc_container` class.
+### `fc-enableSwipe`
 
-### Implementation
-
-```html
-  <div id="unique_id" class="fc_container" fc-enableSwipe>
-    <!-- The cards in this stack will react to touchscreen swiping -->
-  </div>
-```
-
-### Effects
+The swiping enabler will cause the stack to react to touch swipe events.
 
 * Swiping upwards moves down the stack.
 * Swiping downwards moves up the stack.
@@ -83,19 +65,12 @@ Touch swiping is enabled by adding the `fc-enableSwipe` attribute to the `fc_con
 
 ## Tilting
 
-Indicative tilting is enabled by adding the `fc-enableTilt` attribute to the `fc_container` class.
+### `fc-enableTilt`
 
-### Implementation
+The tilting enabler causes cards in the stack to tilt slightly to indicate the direction it will flip/switch while being swiped or dragged.
 
-```html
-  <div id="unique_id" class="fc_container" fc-enableTilt>
-    <!-- The cards in this stack will tilt while being swiped or dragged -->
-  </div>
-```
-
-### Effects
-
-* Card will tilt left or right, or move slightly up or down while being swiped/dragged to indicate that it will flip or move at the end of the event.
+* More resource intensive
+* Useless if swiping or dragging enablers are not also switched on
 
 
 ## Notes
