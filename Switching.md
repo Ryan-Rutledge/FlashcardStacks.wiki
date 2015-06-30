@@ -6,7 +6,7 @@
 
 ## Switch Events
 
-Switch events are methods executed during key moments of flipping from one card in a stack to another. These methods can be assigned in JavaScript, or by seting the `fc-on[switch-event]` attribute in the `fc_container` class.
+Switch events are methods executed during key moments of flipping from one card in a stack to another.
 
 * All switch event methods are sent the flashcard's Stack object as a parameter
 * Card switch events are handled in the following order:
@@ -17,26 +17,30 @@ Switch events are methods executed during key moments of flipping from one card 
 
 #### Example
 
+Entire stacks can be assigned switch events by setting the `fc-on[switch-event]` attribute in the `fc_container` class.
+
 ```html
- <!-- Call customFinishFunction(stack) every time this stack switches cards -->
+ <!-- Execute customFinishFunction(stack) every time this stack switches cards -->
 <div id='unique_id' class='fc_container' fc-onSwitchFinish="customFinishFunction">
   <!-- Stack content -->
 </div>
 ```
 
+OR
+
+Individual flashcards can be assigned switch events by assigning methods to the FlashCard object through JavaScript.
+
+```javascript
+// Assign onSwitch function to every individual CustomCardClass
+CustomCardClass.prototype.onSwitch(stack) {
+  // Code to execute at beginning of switch event goes here
+}
+```
 ## Switching
 
 ### `fc-onSwitch`
 
 Called at the moment a card begins to leave the stack.
-
-#### Example
-
-```javascript
-CustomCardClass.prototype.onSwitch(stack) {
-  // Code to execute at beginning of switch event goes here
-}
-```
 
 ## Finishing
 
@@ -44,27 +48,12 @@ CustomCardClass.prototype.onSwitch(stack) {
 
 Called at the moment a card has finished entering the stack.
 
-#### Example
-
-```javascript
-CustomCardClass.prototype.onSwitchFinish(stack) {
-  // Code to execute at end of switch event goes here
-}
-```
 
 ## Entering
 
 ### `fc-onEnter`
 
 The `onEnter` event is called at the moment a new card begins to enter the stack.
-
-#### Example
-
-```javascript
-CustomCardClass.prototype.onEnter(stack) {
-  // Code to execute while card is entering stack
-}
-```
 
 
 ## Leaving
@@ -73,13 +62,6 @@ CustomCardClass.prototype.onEnter(stack) {
 
 The `onLeave` event is called at the moment a card leaves the stack, but before a new card has entered.
 
-#### Example
-
-```javascript
-CustomCardClass.prototype.onLeave(stack) {
-  // Code to execute while card is leaving stack
-}
-```
 
 ## Notes
 
