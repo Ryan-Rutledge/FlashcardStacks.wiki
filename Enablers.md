@@ -23,7 +23,7 @@ Arrow keys are enabled by adding the `fc-enableArrowkeys` attribute to a `fc_con
 * Right key press - flips the current card over to the right.
 * Left key press - flips the current card over to the left.
 
-<br />
+
 ## Clicking
 
 Clicking is enabled by adding the `fc-enableClick` attribute to the `fc_container` class.
@@ -41,7 +41,6 @@ Clicking is enabled by adding the `fc-enableClick` attribute to the `fc_containe
 * Cards in stack will flip over when clicked
 
 
-<br />
 ## Dragging
 
 Mouse dragging is enabled by adding the `fc-enableDrag` attribute to the `fc_container` class.
@@ -62,7 +61,6 @@ Mouse dragging is enabled by adding the `fc-enableDrag` attribute to the `fc_con
 * Dragging left flips the current card over to the left.
 
 
-<br />
 ## Swiping
 
 Touch swiping is enabled by adding the `fc-enableSwipe` attribute to the `fc_container` class.
@@ -83,7 +81,6 @@ Touch swiping is enabled by adding the `fc-enableSwipe` attribute to the `fc_con
 * Swiping left flips the current card over to the left.
 
 
-<br />
 ## Tilting
 
 Indicative tilting is enabled by adding the `fc-enableTilt` attribute to the `fc_container` class.
@@ -101,7 +98,6 @@ Indicative tilting is enabled by adding the `fc-enableTilt` attribute to the `fc
 * Card will tilt left or right, or move slightly up or down while being swiped/dragged to indicate that it will flip or move at the end of the event.
 
 
-<br />
 ## Notes
 
 * If no enable attributes are used, all features will be enabled.
