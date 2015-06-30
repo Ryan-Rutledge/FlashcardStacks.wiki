@@ -16,7 +16,7 @@ The container can be placed anywhere, and be any size. The flashcards will autom
 
 #### 3. Declare a JavaScript class that contains `drawFront` and `drawBack` methods
 
-The `drawFront` and `drawBack` methods and are called whenever the sides of a flashcard need to be redrawn. Both methods are passed a parameter pointing to the 2d context of the appropriate canvas.
+The `drawFront` and `drawBack` methods are executed whenever the sides of a flashcard need to be redrawn. Both methods are passed a parameter pointing to the 2d context of the appropriate canvas.
 ```javascript
 var CustomCardClass = function(param1, param2) {
   this.val1 = param1;
