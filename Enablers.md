@@ -14,9 +14,8 @@ Enablers are activated by adding the `fc-enable[enabler]` attribute to the `fc_c
 
 #### Example
 
-This code will activate the Arrow Keys enabler:
-
 ```html
+  <!-- Create Stack with arrow keys enabled -->
   <div id="unique_id" class="fc_container" fc-enableArrowkeys>
     <!-- The cards in this stack will react to arrow keys -->
   </div>
