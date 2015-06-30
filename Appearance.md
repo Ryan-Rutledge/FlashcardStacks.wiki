@@ -6,9 +6,20 @@
 
 ## Dimensions
 
-Flashcard dimensions of a stack can be set with the `fc-width` and `fc-height` attributes.
+### `fc-width`
+### `fc-height`
 
-### Implementation
+Set the dimensions of the Flashcards in a stack.
+
+* Sets flashcard max width and height
+* Sets flashcard aspect ratio
+
+#### Default
+
+* `fc-width="600"`
+* `fc-height="400"`
+
+#### Example
 
 ```html
 <div id="unique_id" class="fc_container" fc-width="500" fc-height="400">
@@ -16,22 +27,20 @@ Flashcard dimensions of a stack can be set with the `fc-width` and `fc-height` a
 </div>
 ```
 
-### Effects
-
-* Sets flashcard max width and height
-* Sets flashcard aspect ratio
-
-### Defaults
-
-* `fc-width="600"`
-* `fc-height="400"`
-
-
 ## Margins
 
-The margins can be set with `fc-margin` attribute.
+### `fc-margin`
 
-### Implementation
+Sets the margins of the flashcards within a Stack in relation to their `fc_container`.
+
+* Sets the flashcard's minimum distance from the edge of the container.
+* Is actually setting the `fc_outerHolder` class element's CSS padding. 
+
+#### Default
+
+* `fc-margin="1%"`
+
+#### Example
 
 ```html
 <div id="unique_id" class="fc_container" fc-margin="10% 5px">
@@ -41,16 +50,6 @@ The margins can be set with `fc-margin` attribute.
   -->
 </div>
 ```
-
-### Effects
-
-* Sets the flashcard's minimum distance from the edge of the container.
-* Is actually setting the `fc_outerHolder` class element's CSS padding. 
-
-### Defaults
-
-* `fc-margin="1%"`
-
 
 ## Notes
 
