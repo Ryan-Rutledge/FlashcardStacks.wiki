@@ -27,10 +27,10 @@ If no enable attributes are used, all enablers will be activated.
 
 The arrow keys enabler will cause the stack to react to arrow key click events.
 
-* Up key press - moves down the stack.
-* Down key press - moves up the stack.
-* Right key press - flips the current card over to the right.
-* Left key press - flips the current card over to the left.
+* Up key press - moves down the stack
+* Down key press - moves up the stack
+* Right key press - flips the current card over to the right
+* Left key press - flips the current card over to the left
 
 
 ## Clicking
@@ -46,10 +46,10 @@ The clicking enabler will cause cards in stack to flip over in reaction to click
 
 The dragging enabler will cause the stack to react to mouse drag events.
 
-* Dragging upwards moves down the stack.
-* Dragging downwards moves up the stack.
-* Dragging right flips the current card over to the right.
-* Dragging left flips the current card over to the left.
+* Dragging upwards moves down the stack
+* Dragging downwards moves up the stack
+* Dragging right flips the current card over to the right
+* Dragging left flips the current card over to the left
 
 
 ## Swiping
@@ -58,10 +58,10 @@ The dragging enabler will cause the stack to react to mouse drag events.
 
 The swiping enabler will cause the stack to react to touch swipe events.
 
-* Swiping upwards moves down the stack.
-* Swiping downwards moves up the stack.
-* Swiping right flips the current card over to the right.
-* Swiping left flips the current card over to the left.
+* Swiping upwards moves down the stack
+* Swiping downwards moves up the stack
+* Swiping right flips the current card over to the right
+* Swiping left flips the current card over to the left
 
 
 ## Tilting
