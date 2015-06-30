@@ -8,9 +8,11 @@
 
 Enablers are pre-existing event handlers that can be easily applied to cards through HTML attributes.
 
-### Usage
-
 Enablers are activated by adding the `fc-enable[enabler]` attribute to the `fc_container` class.
+
+#### Default
+
+If no enable attributes are used, all enablers will be activated.
 
 #### Example
 
@@ -74,5 +76,5 @@ The tilting enabler causes cards in the stack to tilt slightly to indicate the d
 
 ## Notes
 
-* If no enable attributes are used, all features will be enabled.
-* Arrow key animations are unaffected by the `fc-enableTilt` attribute.
+* Arrow key animations are unaffected by the `fc-enableTilt` attribute
+* Once one or more enabler attributes are implemented, FlashcardStacks will cancel the default activation all other attributes
