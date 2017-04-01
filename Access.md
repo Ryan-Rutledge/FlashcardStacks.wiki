@@ -33,7 +33,7 @@ The `fc` class also contains arrays pointing to Stack objects according to their
 ```javascript
 
 // Flip current card right in all stacks with tilting enabled
-for var i in tiltStacks {
-  tiltStacks[i].moveCard(fc.MOVEMENT.RIGHT);
-}
+fc.tiltStacks.forEach(function(stack) {
+  stack.moveCard(fc.MOVEMENT.RIGHT);
+});
 ```
