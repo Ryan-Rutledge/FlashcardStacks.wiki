@@ -6,7 +6,7 @@
 
 ## Stacks Array
 
-The `fc` class contains an associative array of Stack objects named `stacks`. The key for each stack is its unique id.
+The `fc` class contains an associative array of Stack objects named `stacks`. The key for each stack is its element id.
 
 #### Example
 
